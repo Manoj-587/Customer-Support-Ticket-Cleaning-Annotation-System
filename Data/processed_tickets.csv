@@ -1,0 +1,6 @@
+ticket_id,ticket_text,clean_text,corrected_text,processed_text,entities,issue_type,sentiment
+1,Pls fix my login asap!!! 😡,pls fix my login asap,pus fix my login sap,pus fix login sap,,Login Issue,Neutral
+2,Payment failed yesterday for my Amazon Prime subscription,payment failed yesterday for my amazon prime subscription,payment failed yesterday for my amazon prime subscription,payment fail yesterday amazon prime subscription,yesterday (DATE),Payment Issue,Negative
+3,App crashes whenever I try to upload a file,app crashes whenever i try to upload a file,pp clashes whenever i try to unload a file,pp clash whenever try unload file,pp clash (ORG),General Query,Neutral
+4,Need refund for last month bill,need refund for last month bill,need refund for last month bill,need refund last month bill,last month (DATE),Payment Issue,Neutral
+5,Unable to reset password since Monday,unable to reset password since monday,unable to rest password since monday,unable rest password since monday,monday (DATE),Login Issue,Negative
